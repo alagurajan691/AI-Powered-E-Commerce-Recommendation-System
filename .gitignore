@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+node_modules/
+dist/
+build/
+.DS_Store
+.env
+*.log
+backend/.venv/
+ml-service/.venv/

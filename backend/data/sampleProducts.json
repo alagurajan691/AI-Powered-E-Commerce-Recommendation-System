@@ -1,0 +1,344 @@
+[
+    {
+        "title":  "Noise-Canceling Wireless Headphones Pro",
+        "category":  "Electronics",
+        "price":  249.99,
+        "description":  "Premium over-ear headphones with adaptive ANC and 40-hour battery life.",
+        "tags":  [
+                     "audio",
+                     "wireless",
+                     "anc",
+                     "music"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800"
+                   ],
+        "rating":  4.7,
+        "stock":  82,
+        "featured":  true,
+        "_id":  "64f100000000000000000001"
+    },
+    {
+        "title":  "Smart Fitness Band X2",
+        "category":  "Electronics",
+        "price":  79.99,
+        "description":  "Track steps, sleep, and heart-rate with AMOLED display and 10-day battery.",
+        "tags":  [
+                     "fitness",
+                     "wearable",
+                     "health",
+                     "bluetooth"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=800"
+                   ],
+        "rating":  4.4,
+        "stock":  140,
+        "featured":  true,
+        "_id":  "64f100000000000000000002"
+    },
+    {
+        "title":  "Ergonomic Mesh Office Chair",
+        "category":  "Furniture",
+        "price":  189.0,
+        "description":  "Breathable mesh back support with lumbar adjustment for long work sessions.",
+        "tags":  [
+                     "office",
+                     "comfort",
+                     "home-office",
+                     "ergonomic"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1596162954151-cdcb4c0f70a8?w=800"
+                   ],
+        "rating":  4.5,
+        "stock":  55,
+        "featured":  false,
+        "_id":  "64f100000000000000000003"
+    },
+    {
+        "title":  "Minimalist Wooden Coffee Table",
+        "category":  "Furniture",
+        "price":  129.5,
+        "description":  "Scandinavian-style coffee table crafted from oak veneer and steel legs.",
+        "tags":  [
+                     "living-room",
+                     "wood",
+                     "minimal",
+                     "decor"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1493666438817-866a91353ca9?w=800"
+                   ],
+        "rating":  4.3,
+        "stock":  38,
+        "featured":  false,
+        "_id":  "64f100000000000000000004"
+    },
+    {
+        "title":  "UltraSoft Cotton Hoodie",
+        "category":  "Fashion",
+        "price":  49.99,
+        "description":  "Everyday unisex hoodie with brushed fleece interior and relaxed fit.",
+        "tags":  [
+                     "apparel",
+                     "casual",
+                     "winter",
+                     "unisex"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800"
+                   ],
+        "rating":  4.6,
+        "stock":  120,
+        "featured":  true,
+        "_id":  "64f100000000000000000005"
+    },
+    {
+        "title":  "Running Shoes Velocity 3",
+        "category":  "Fashion",
+        "price":  109.0,
+        "description":  "Lightweight running shoes with responsive foam and breathable knit upper.",
+        "tags":  [
+                     "sports",
+                     "running",
+                     "shoes",
+                     "training"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800"
+                   ],
+        "rating":  4.5,
+        "stock":  98,
+        "featured":  true,
+        "_id":  "64f100000000000000000006"
+    },
+    {
+        "title":  "Organic Matcha Starter Kit",
+        "category":  "Grocery",
+        "price":  34.99,
+        "description":  "Ceremonial grade matcha powder with whisk set and instruction guide.",
+        "tags":  [
+                     "tea",
+                     "organic",
+                     "wellness",
+                     "kitchen"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1498603911539-01ce6c9b2f7d?w=800"
+                   ],
+        "rating":  4.2,
+        "stock":  64,
+        "featured":  false,
+        "_id":  "64f100000000000000000007"
+    },
+    {
+        "title":  "Cold Brew Coffee Beans 1kg",
+        "category":  "Grocery",
+        "price":  24.99,
+        "description":  "Single-origin medium roast beans optimized for smooth cold brew flavor.",
+        "tags":  [
+                     "coffee",
+                     "beans",
+                     "beverage",
+                     "kitchen"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1511920170033-f8396924c348?w=800"
+                   ],
+        "rating":  4.8,
+        "stock":  200,
+        "featured":  true,
+        "_id":  "64f100000000000000000008"
+    },
+    {
+        "title":  "Smart LED TV 55-inch 4K",
+        "category":  "Electronics",
+        "price":  549.0,
+        "description":  "4K HDR smart television with Dolby Vision and built-in streaming apps.",
+        "tags":  [
+                     "tv",
+                     "entertainment",
+                     "smart-home",
+                     "4k"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=800"
+                   ],
+        "rating":  4.6,
+        "stock":  31,
+        "featured":  true,
+        "_id":  "64f100000000000000000009"
+    },
+    {
+        "title":  "Portable Bluetooth Speaker Mini",
+        "category":  "Electronics",
+        "price":  59.0,
+        "description":  "Compact waterproof speaker with punchy bass and 18-hour battery life.",
+        "tags":  [
+                     "audio",
+                     "speaker",
+                     "travel",
+                     "wireless"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1589003077984-894e133dabab?w=800"
+                   ],
+        "rating":  4.4,
+        "stock":  175,
+        "featured":  false,
+        "_id":  "64f10000000000000000000a"
+    },
+    {
+        "title":  "Ceramic Non-stick Cookware Set",
+        "category":  "Home \u0026 Kitchen",
+        "price":  139.0,
+        "description":  "10-piece toxin-free cookware set with induction-ready base.",
+        "tags":  [
+                     "kitchen",
+                     "cookware",
+                     "home",
+                     "chef"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1584990347449-60f73c0f6690?w=800"
+                   ],
+        "rating":  4.5,
+        "stock":  73,
+        "featured":  true,
+        "_id":  "64f10000000000000000000b"
+    },
+    {
+        "title":  "Air Purifier with HEPA Filter",
+        "category":  "Home \u0026 Kitchen",
+        "price":  159.0,
+        "description":  "Quiet room purifier with PM2.5 monitoring and auto mode.",
+        "tags":  [
+                     "air",
+                     "home",
+                     "health",
+                     "smart-home"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800"
+                   ],
+        "rating":  4.3,
+        "stock":  47,
+        "featured":  false,
+        "_id":  "64f10000000000000000000c"
+    },
+    {
+        "title":  "STEM Coding Robot Kit for Kids",
+        "category":  "Toys",
+        "price":  89.99,
+        "description":  "Build-and-code robot toy for ages 8+ with drag-and-drop programming.",
+        "tags":  [
+                     "education",
+                     "robotics",
+                     "kids",
+                     "stem"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1581091870622-5d1cf8d7b6fd?w=800"
+                   ],
+        "rating":  4.7,
+        "stock":  66,
+        "featured":  false,
+        "_id":  "64f10000000000000000000d"
+    },
+    {
+        "title":  "Travel Backpack 40L",
+        "category":  "Travel",
+        "price":  69.0,
+        "description":  "Cabin-friendly backpack with laptop sleeve and anti-theft pockets.",
+        "tags":  [
+                     "travel",
+                     "outdoor",
+                     "bag",
+                     "luggage"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800"
+                   ],
+        "rating":  4.4,
+        "stock":  110,
+        "featured":  false,
+        "_id":  "64f10000000000000000000e"
+    },
+    {
+        "title":  "Skincare Hydration Combo",
+        "category":  "Beauty",
+        "price":  59.0,
+        "description":  "Hydrating cleanser, toner, and serum set for daily skin barrier care.",
+        "tags":  [
+                     "skincare",
+                     "beauty",
+                     "self-care",
+                     "hydration"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800"
+                   ],
+        "rating":  4.5,
+        "stock":  88,
+        "featured":  true,
+        "_id":  "64f10000000000000000000f"
+    },
+    {
+        "title":  "Yoga Mat Eco Grip",
+        "category":  "Sports",
+        "price":  35.0,
+        "description":  "Non-slip eco-friendly yoga mat with alignment markers.",
+        "tags":  [
+                     "fitness",
+                     "yoga",
+                     "workout",
+                     "wellness"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1599447421416-3414500d18a5?w=800"
+                   ],
+        "rating":  4.2,
+        "stock":  132,
+        "featured":  false,
+        "_id":  "64f100000000000000000010"
+    },
+    {
+        "title":  "Mechanical Keyboard TKL RGB",
+        "category":  "Electronics",
+        "price":  119.0,
+        "description":  "Hot-swappable mechanical keyboard with tactile switches and per-key RGB.",
+        "tags":  [
+                     "keyboard",
+                     "gaming",
+                     "productivity",
+                     "pc"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=800"
+                   ],
+        "rating":  4.6,
+        "stock":  61,
+        "featured":  true,
+        "_id":  "64f100000000000000000011"
+    },
+    {
+        "title":  "Noise-Isolating USB Microphone",
+        "category":  "Electronics",
+        "price":  99.0,
+        "description":  "Cardioid condenser USB microphone for streaming and podcast recording.",
+        "tags":  [
+                     "audio",
+                     "microphone",
+                     "creator",
+                     "streaming"
+                 ],
+        "images":  [
+                       "https://images.unsplash.com/photo-1520170350707-b2da59970118?w=800"
+                   ],
+        "rating":  4.5,
+        "stock":  52,
+        "featured":  false,
+        "_id":  "64f100000000000000000012"
+    }
+]
